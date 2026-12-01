@@ -15,7 +15,7 @@ main{max-width:1150px;margin:20px auto 65px;padding:0 15px} .card{border:1px sol
 </style>
 </head>
 <body>
-<header class="top"><div class="topinner"><div><div class="brand">🦁 Modul 3 · Abschlusstrainer</div><div class="subbrand">Dein persönlicher IT-Lerntrainer · 11 EduByte-Bereiche · Firefox-freundliche Fassung</div></div><div class="actions"><span id="storageStatus" class="status">Lokal gespeichert</span><button class="btn smol" id="topHome">⌂ Start</button><button class="btn smol" id="topErrors">Fehlerliste</button><button class="btn smol" id="topReset">Zurücksetzen</button><button class="btn smol" id="stopAudio">■ Ton stoppen</button></div></div></header>
+<header class="top"><div class="topinner"><div><div class="brand">🦁 Modul 3 · Abschlusstrainer</div><div class="subbrand">Dein persönlicher IT-Lerntrainer · Firefox-freundliche Fassung</div></div><div class="actions"><span id="storageStatus" class="status">Lokal gespeichert</span><button class="btn smol" id="topHome">⌂ Start</button><button class="btn smol" id="topErrors">Fehlerliste</button><button class="btn smol" id="topReset">Zurücksetzen</button><button class="btn smol" id="stopAudio">■ Ton stoppen</button></div></div></header>
 <main id="app"><div class="card"><p>Trainer wird geladen …</p></div></main>
 <div id="modalHost"></div>
 <footer class="footer">Lerntrainer · Offline nutzbar · Fragen aus Unterrichtsmaterialien · Keine Online-Konten nötig</footer>
@@ -104,7 +104,7 @@ ${ongoing?`<section class="card resume-box"><h2>▶ Gespeicherte Sitzung</h2><p>
 ${latest?`<section class="card resume-box"><h2>Letztes Ergebnis: ${Math.round(100*ses.result.done/ses.result.total)} %</h2><div class="actions"><button class="btn primary" data-act="reviewLast">Auswertung noch einmal ansehen</button><button class="btn" data-act="clearSession">Ergebnis schließen</button></div></section>`:''}
 
 <section class="card" id="schwerpunkt"><div class="eyebrow">Gezielt für die Prüfung lernen</div><h2>🎯 Schwerpunkttraining</h2>
-<p><b>Prüfungs-Schwerpunkte: E01, E03, E04 und E05.</b> E11 und E12 gehören nicht zu dieser Auswahl. Alle anderen Bereiche bleiben im normalen Lerntraining und in der Gesamtprüfung verfügbar.</p>
+<p><b>Prüfungs-Schwerpunkte: E01, E03, E04 und E05.</b> Alle anderen Bereiche bleiben im normalen Lerntraining und in der Gesamtprüfung verfügbar.</p>
 <p class="small muted"><b>${focusQuestions().length} Fragen</b> im Schwerpunkt · Fragen und Antwortmöglichkeiten bei jedem Durchgang gemischt</p>
 <div class="actions"><button class="btn primary" data-act="startFocus" data-set="original">📘 Schwerpunkt: Originalfragen</button><button class="btn" data-act="startFocus" data-set="variant">✍️ Anders gefragt</button><button class="btn" data-act="startFocus" data-set="mixed">🔀 Alles gemischt</button><button class="btn ghost" data-act="startFocusExam">⏱️ 40 Schwerpunktfragen / 40 Min.</button></div>
 </section>
